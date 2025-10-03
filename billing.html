@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Billing page</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+  </head>
+  <body class="body-center-items">
+
+    <header>
+        <nav>
+      <ul>
+        <li>
+          <a href="profile.html" class="home" aria-label="Volver a inicio">
+            <i class="bx bx-arrow-back"></i>
+          </a>
+        </li>
+         <li class="balance-display">
+          Balance: <span class="user-balance">$13,500.00</span>
+        </li>
+      </ul>
+    </nav>
+    </header>
+
+
+  <div class="billing">
+    <div class="billing-left">
+      <h2>Choose Your Bank</h2>
+      <button class="bank-option">Banco Estado</button>
+      <button class="bank-option">Santander</button>
+      <button class="bank-option">BBVA</button>
+      <button class="bank-option">Webpay</button>
+      <a href="main_page.html"><button class="bank-option exit-btn">Exit</button></a>
+    </div>
+
+    
+    <div class="billing-right">
+      <div class="bank-display">
+        <img src="https://via.placeholder.com/200x120" alt="Bank Logo" class="bank-img">
+        
+        <div class="transaction-type-selector">
+          <button class="type-btn active" id="deposit-btn">Depositar</button>
+          <button class="type-btn" id="withdraw-btn">Retirar</button>
+        </div>
+        
+        <div class="amount-section">
+          <label for="amount">Enter Amount:</label>
+          <input type="number" id="amount" placeholder="$0.00">
+          <button class="add-btn" id="action-btn">Add Funds</button>
+        </div>
+        
+        <div class="transaction-details">
+          <h3>Detalles de Transacción</h3>
+          <p>Tipo: <span id="transaction-type">Depósito</span></p>
+          <p>Monto: <span id="transaction-amount">$0.00</span></p>
+          <p>Comisión: <span id="transaction-fee">$0.00</span></p>
+          <p>Total: <span id="transaction-total">$0.00</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Governor of Luck</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  </head>
+  <body class="index-body">
+
+     <header>
+      <a href="index.html" class="logo-contenedor" aria-label="Home">
+        <img src="logo_blanco.png" alt="Logo" class="logo" />
+        <span class="logo-texto">Governor of Luck</span>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="about_us.html">About us</a></li>
+          <li><a href="game_rules.html">Rules of the game</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="hero" role="main">
+      <div class="hero-inner">
+        <section class="hero-left" aria-label="Brand logo">
+          <div class="brand-logos">
+            <img src="images/wheel_logo.png" alt="Wheel Logo" class="logo-wheel">
+            <img src="images/logo_text.png" alt="Logo Text" class="logo-text-img">
+            <p class="tagline">Spin, Win &amp; Celebrate Like a True Champion</p>
+          </div>
+        </section>
+
+        <div class="divider" aria-hidden="true"></div>
+
+        <!-- LOGIN FORM -->
+        <aside class="hero-right" aria-label="Login form">
+           <form class="login"   action="main_page.html" target="_blank">
+            <h1>Login</h1>
+
+            <div class="usuario">
+              <input type="text" name="username" placeholder="Username or email" required>
+              <i class='bx bxs-user'></i>
+            </div>
+
+            <div class="usuario">
+              <input type="password" name="password" placeholder="Password" required>
+              <i class='bx bxs-lock-alt'></i>
+            </div>
+
+            <div class="remember">
+              <label><input type="checkbox" name="remember"> Remember me</label>
+              <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="boton">Sign in</button>
+
+            <div class="lin">
+              <p>Don't have an account? <a href="index2.html">Register</a></p>
+            </div>
+          </form>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

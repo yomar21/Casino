@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile page</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+  </head>
+  <body class="body-center-items">
+    <header>
+        <nav>
+      <ul>
+        <li>
+          <a href="main_page.html" class="home" aria-label="Volver a inicio">
+            <i class="bx bx-arrow-back"></i>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    </header>
+
+    <div class="prpage">
+        <div class="profile-container">
+            <div class="profile-header">
+                <img src="https://i.postimg.cc/prSmPJNk/policarpio.webp" alt="Profile Picture" class="profile-pic">
+                <div class="profile-info">
+                    <h1>Yomar Perez</h1>
+                    <p><i class='bx bx-envelope'></i> yomar.perez@email.com</p>
+                    <p><i class='bx bx-user'></i> Yomar Perez </p>
+                    <p><i class='bx bx-id-card'></i> ID: 27342</p>
+                    <p><i class='bx bx-wallet'></i> Balance: <span class="user-balance">$13,500.00</span></p>
+                </div>
+            </div>
+            
+            <div class="profile-main-content">
+
+                <div class="side">
+                    <a href="#"><b><i class='bx bx-user'></i> Profile</b></a>
+                    <a href="#"><i class='bx bx-lock-alt'></i> Privacy</a>
+                    <a href="#"><i class='bx bx-shield'></i> Security</a>
+                    <a href="billing.html"><i class='bx bx-credit-card'></i> Billing</a>
+                    <a href="main_page.html"><i class='bx bx-log-out'></i> Exit</a>
+                </div>
+                
+                <div class="profile-sections">
+                    <div class="transactions-section">
+                        <h2><i class='bx bx-history'></i> Last transactions</h2>
+                        <div class="transactions-list">
+                            <div class="transaction-item">
+                                <span class="transaction-date">15/10/2023</span>
+                                <span class="transaction-type deposit">Deposit</span>
+                                <span class="transaction-amount">+$500.00</span>
+                            </div>
+                            <div class="transaction-item">
+                                <span class="transaction-date">12/10/2023</span>
+                                <span class="transaction-type withdrawal">Withdraw</span>
+                                <span class="transaction-amount">-$200.00</span>
+                            </div>
+                            <div class="transaction-item">
+                                <span class="transaction-date">08/10/2023</span>
+                                <span class="transaction-type deposit">Deposit</span>
+                                <span class="transaction-amount">+$300.00</span>
+                            </div>
+                            <div class="transaction-item">
+                                <span class="transaction-date">05/10/2023</span>
+                                <span class="transaction-type bet">Bet</span>
+                                <span class="transaction-amount">-$50.00</span>
+                            </div>
+                            <div class="transaction-item">
+                                <span class="transaction-date">01/10/2023</span>
+                                <span class="transaction-type win">Win</span>
+                                <span class="transaction-amount">+$700.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="quick-actions">
+                        <h2><i class='bx bx-rocket'></i> Quick actions</h2>
+                        <div class="action-buttons">
+                            <button class="action-btn deposit-btn" onclick="window.location.href='billing.html'">
+                                <i class='bx bx-credit-card'></i> Deposit 
+                            </button>
+                            <button class="action-btn withdraw-btn" onclick="window.location.href='billing.html?action=withdraw'">
+                                <i class='bx bx-money-withdraw'></i> Withdraw
+                            </button>
+                            <button class="action-btn play-btn" onclick="window.location.href='main_page.html'">
+                                <i class='bx bx-joystick'></i> Play Roulette
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
