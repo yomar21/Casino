@@ -442,6 +442,7 @@ body.main-page-body {
   flex-direction: column;
   align-items: center;
   gap: 20px;
+  position: relative; 
 }
 .roulette-wheel {
   position: relative;
@@ -475,6 +476,7 @@ body.main-page-body {
   background: #333;
   overflow: hidden;
   display: flex;
+   transition: transform 5s ease-out;
 }
 .roulette-numbers {
   position: absolute;
@@ -620,6 +622,40 @@ body.main-page-body {
 .bet-button:hover {
   background: rgba(224, 224, 224, 0.7);
   border-color: #02692d;
+}
+#result-display {
+  /* Posición y tamaño */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  
+  /* Apariencia */
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  border: 4px solid rgb(223, 196, 45);
+  font-size: 36px;
+  font-weight: bold;
+  
+  /* Centrado del número */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Lógica de visibilidad */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s, visibility 0.5s;
+  z-index: 20; /* Para que aparezca por encima de la ruleta */
+}
+
+/* Clase que añadiremos con JS para mostrar el resultado */
+#result-display.show {
+  opacity: 1;
+  visibility: visible;
 }
 .history-title {
   font-size: 20px;
@@ -1012,4 +1048,20 @@ header nav ul {
 }
 .add-btn:hover {
   background: rgba(230,184,0,0.8);
+}
+
+
+#result-display.green {
+  background-color: #008000; /* Verde ruleta */
+  border-color: #ffffff;
+}
+
+#result-display.red {
+  background-color: #c33; /* Rojo ruleta */
+  border-color: #ffffff;
+}
+
+#result-display.black {
+  background-color: #222; /* Negro ruleta */
+  border-color: #ffffff;
 }
